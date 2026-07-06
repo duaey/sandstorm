@@ -1,0 +1,15 @@
+{
+  "name": "kum-firtinasi-server",
+  "version": "1.0.0",
+  "description": "Authoritative WebSocket server for the browser top-down shooter",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
